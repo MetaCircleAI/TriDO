@@ -96,5 +96,7 @@ python infer.py --config examples/configs/kick.yaml \
 ```
 
 `rollout.npz` contains vertex positions, mesh connectivity, the collider
-trajectory and the sampling times. The GIF uses the original 122 saved frames
-of the 5k Kick rollout, centered for display. No alignment is used in scoring.
+trajectory and the sampling times. The GIF shows all 122 saved frames of the
+5k Kick rollout at 25 fps. A fixed-scale camera follows a smoothed hip path,
+with a short dissolve between the last and first poses for looping. These
+display choices do not affect the simulation or trajectory scoring.
