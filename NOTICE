@@ -1,0 +1,17 @@
+TriDO: Learning Neural Deformable Optimizers in Seconds
+Bangzhe Huang and Ziming Liu
+
+This distribution includes and modifies code from Neural Deformable
+Optimizer (NeDO), by Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin
+and Anka He Chen, https://github.com/zhojyu/nedo (Apache License 2.0).
+Changes include the three-view optimizer, history handling, packed
+training, replay, numerical kernels, data and checkpoint interfaces.
+
+Parts of the collision implementation are derived from Newton,
+https://github.com/newton-physics/newton. The original source notices
+are retained. See LICENSE for the Apache License 2.0.
+
+Training uses HOOD, ContourCraft, VTO-Dataset and SMPL. The rendered
+Kick example uses the NeDO scene based on Codim-IPC. Original datasets,
+third-party meshes and body models are not distributed in this repository.
+Their respective terms apply separately.
